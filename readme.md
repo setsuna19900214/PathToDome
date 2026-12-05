@@ -8,9 +8,9 @@
 
 - 主线、活动剧情（含无尽梦魇、诡境余音、深域迷廊系列）。
 - 禁闭者档案、聆听、审查、梦境和人格色谱。
-- 监管系统、情绪检测及派遣文本。
-- 零镜系统中的狄斯城、入夜纪年及狂厄档案。
-- 普通烙印与禁闭者专属烙印的完整图鉴档案。
+- 监管系统、情绪检测及派遣。
+- 零镜系统。
+- 普通烙印与禁闭者专属烙印。
 
 ## 当前提供的文本语言：
 
@@ -24,8 +24,8 @@
 
 ## 下载
 
-在 [Releases](https://github.com/setsuna19900214/PathToDome/releases/latest) 下载对应语言的 ZIP：`zh-hans.zip`、`zh-hant.zip`、`en.zip`、`ja.zip`、`ko.zip`。
-每个压缩包包含对应语言目录，以及公共 `附录.md`、`readme.md`、`version.json`。版本文件保留 CN 和 Global 的完整版本信息。
+ [Releases](https://github.com/setsuna19900214/PathToDome/releases/latest) 下载对应语言的 ZIP：`zh-hans.zip`、`zh-hant.zip`、`en.zip`、`ja.zip`、`ko.zip`。
+每个压缩包包含对应语言目录，以及公共 `附录.md`、`readme.md`、`version.json`。
 
 ## 阅读说明
 
