@@ -19,7 +19,7 @@
       }
     },
     "global": {
-      "resourceVersion": "1.9.76",
+      "resourceVersion": "1.9.77",
       "languages": [
         "zh-hant",
         "en",
@@ -27,12 +27,12 @@
         "ko"
       ],
       "majorVersion": "1.9",
-      "startupResourceVersion": "1.9.76",
-      "cdnLatestResourceVersion": "1.9.76",
+      "startupResourceVersion": "1.9.77",
+      "cdnLatestResourceVersion": "1.9.77",
       "apkVersion": "1.9.2",
       "sceneVersion": null,
-      "buildRevision": "1129824",
-      "buildRevisionResourceVersion": "1.9.76",
+      "buildRevision": "1130213",
+      "buildRevisionResourceVersion": "1.9.77",
       "apkBaseline": {
         "resourceVersion": "1.9.2",
         "buildRevision": "1087790"
