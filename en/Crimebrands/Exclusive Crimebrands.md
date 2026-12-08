@@ -721,9 +721,10 @@ The past slips past us in its endless flow."
 
 "Let me suffer for you. Let me sacrifice for you. Let me be reborn into this world..."
 
-## \#\#\# — Daffodil
+## Lesser Art — Daffodil
 
-\#\#\#
+"Unworthy... These things have no right to exist."
+"Aren't you ashamed of yourselves?"
 
 ## \#\#\# — Arancia
 

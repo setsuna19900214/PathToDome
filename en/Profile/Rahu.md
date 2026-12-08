@@ -24,8 +24,8 @@ Incident: Erica Villa Incidents
 
 **1**
 
-Born in Syndicate, she signed up with the FAC during her youthful days. After breezing through the initiation, she made her way to the FAC's elite division, showcasing her skills on the frontlines for over a decade.
-Yet, in N.F. 103, tragedy struck when her squad met its end in the DisSea. This drove her to the edge, leading her to lash out at the top brass. She might have cooled down since, but whispers say she's plotting something big and dangerous.
+Born in Syndicate, she signed up with the FAC during her youthful days. After breezing through the initiation, she made her way to the FAC's elite division, showcasing her skills on the frontlines for eleven years.
+Her career took a tragic turn in N.F. 103, when her squad met its end in the DisSea. This drove her to the edge, leading her to lash out at the top brass. She might have cooled down since, but whispers say she's plotting something big and dangerous.
 
 **1**
 

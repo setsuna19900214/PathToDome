@@ -1,56 +1,60 @@
 # Phanuel Supervision System
 
-### 「###」
+### 「Doll Makeup」
 
 Location: Management Center
 
 Urgency: ⚠⚠⚠
 
-###
+As you pass by Daffodil's room, you happen to catch her in the middle of doing Phanuel's makeup.
 
-###
+Phanuel sits in the chair with her eyes closed, humming a tune, while Daffodil holds a makeup brush with an intensity that makes her look as though she is glazing a freshly fired ceramic piece.
 
-###
+Hearing your footsteps, Phanuel's eyes fly open and she calls out to you.
 
-Phanuel: ###
+Phanuel: Chief, you've come at just the right time! Come take a look at my doll makeup today. How does it look?
 
-Daffodil: ###
+Daffodil: ...This is my first time doing makeup on a living person, so I'd love to hear your thoughts too, Chief.
 
 - Observe
 
-  ###
+  You study Phanuel's makeup closely.
+
+  Daffodil's technique is undeniably meticulous, and the details are practically flawless. The only catch is that Phanuel's complexion has been rendered so pale that she hardly looks human.
 
 
-  - ###
+  - Gently point it out
 
-    Chief: ###
+    Chief: I think it looks wonderful. Though... it might not be the most practical look for everyday wear.
 
-    Phanuel: ###
+    Phanuel: Eh? Really? Let me see!
 
-    Phanuel: ###
+    Phanuel: It's definitely a far cry from my usual look, but it could double as a limited-edition stage style. Thanks a bunch!
 
-    Daffodil: ###
+    Daffodil: You don't mind? ...Chief is right. The foundation tone can still use some tweaking... If you'd grant me another chance, I'll definitely...
 
-    Phanuel: ###
+    Phanuel: Of course I don't mind! Does that mean we get to do a makeup session together again?
 
-    Phanuel: ###
+    Phanuel: As a special perk for my fan, I can do your makeup too!
 
-  - ###
+    Even though my usual looks are all handled by the glam team, I promise to channel all my love and happiness right through the brushes to you!
+
+  - Suggest some tweaks
 
 
   <br>
 
-  Chief: ###
+  Chief: I think it would be best to wait until you've finished styling Phanuel's hair before passing a final judgment.
 
-  ###
+  Daffodil quickly sets to work restyling Phanuel's hair, swapping in accessories that tie the whole look together.
 
-  ###
+  As it turns out, while the ghostly pale palette is hardly everyday fare, paired with Phanuel, it carries a uniquely refined charm.
 
-  Phanuel: ###
+  Phanuel: Ooh, what a striking look! My Cherubs are going to love this!
 
-  Daffodil: ###
+  Daffodil: Really...? I'm glad you're happy with it...
 
-  ###
+  Daffodil gazes down at the makeup brush in her hand, looking slightly flustered by the direct praise. Even so, the tension in her expression has clearly melted away.
 
 ### 「Formulaic Apology」
 

@@ -102,32 +102,32 @@ Siglinde: Thank you for your trust. I will ensure the frontline comms remain fla
 
 #### Attire Obtained
 
-Siglinde: ###
+Siglinde: Reporting in. I've arrived at the designated location and successfully blended in. Awaiting contact's arrival. No abnormalities to report for now... Chief? What are you doing here? Shh, quiet. Come over here first, the streetlight will give you away.
 
 #### Level Up
 
-Siglinde: ###
+Siglinde: Signal adjustment complete. Even if the rain messes with the reflections, I can still lock onto the target quickly.
 
 #### Greeting
 
-Siglinde: ###
+Siglinde: Chief, the rustling of leaves underfoot will give away your position... But I can't just ask you to leave either, so please don't make any sudden moves. Let's wait here quietly together.
 
 #### Ordinary Contact 1
 
-Siglinde: ###
+Siglinde: The evening bells, the glow of the oil lamp, and these fallen leaves... What do you see in these details, Chief? Well, there's no need to keep guessing, because there's nothing here. None of it has anything to do with my contact. This mission is confidential, even from you.
 
 #### Ordinary Contact 2
 
-Siglinde: ###
+Siglinde: In the downtime between missions, I sometimes pause to watch the passersby on the street, and contemplate the question that has long troubled me—as a soldier, is my duty to bring victory, or to guard these peaceful nights?
 
 #### Idle
 
-Siglinde: ###
+Siglinde: Still nothing... The sun's almost down, yet the contact still hasn't shown up. Seems we'll need to be patient for a little longer.
 
 #### Annoyed
 
-Siglinde: ###
+Siglinde: Careful, Chief, don't touch my headpiece. There's a receiver hidden inside. You do realize that could have cut off my contact with the informant completely, right?
 
 #### Special Attention
 
-Siglinde: ###
+Siglinde: I don't mind sharing an umbrella, Chief, so feel free to stand closer. Don't worry, it won't interfere with my mission. After all, the sun's afterglow can be rather harsh on the eyes, and looking after you is part of my duty.

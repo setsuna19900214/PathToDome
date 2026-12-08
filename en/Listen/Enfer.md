@@ -148,34 +148,34 @@ Enfer: Have you decided? What kind of ornament do you want me to carve this jade
 
 #### Attire Obtained
 
-Enfer: ###
+Enfer: Welcome to the show, dear audience. Stage design? Prop models? Let's not dwell on appearances. Just sit back and enjoy the performance. What I have for you tonight is... a perfect lie, hehe.
 
 #### Level Up
 
-Enfer: ###
+Enfer: Now, shed yourself of that false mask.
 
 #### Greeting
 
-Enfer: ###
+Enfer: Just one more step, and you'll finally glimpse the truth of tonight's show... Come, let us draw back this secret curtain together.
 
 #### Ordinary Contact 1
 
-Enfer: ###
+Enfer: Tell me, what delusions are dancing through your mind right now? And what is it you're fearing? I can sculpt it, recreate it in full, and let you... become immersed in your own nightmare.
 
 #### Ordinary Contact 2
 
-Enfer: ###
+Enfer: These sculptures are labors of love, for I've poured my entire being into creating them. Ah, yes, that reaction is exactly what I wanted to see... Oops, I meant, I sincerely apologize for startling our dear audience, hehe.
 
 #### Idle
 
-Enfer: ###
+Enfer: Shh, quiet now. Don't wake them... Now then, which naughty child is it that dares to disturb our audience's wonderful dream?
 
-Enfer: ###
+Enfer: Shh, quiet now. Don't wake them... Now then, which naughty child is it that dares to disturb our audience's wonderful dream?
 
 #### Annoyed
 
-Enfer: ###
+Enfer: Patience. I'd never neglect a special guest such as yourself, of course. Just follow the rules of the show... and the next act... will be yours to begin.
 
 #### Special Attention
 
-Enfer: ###
+Enfer: In this theater, reality and dream have blurred into the same haze. So I'd advise you not to stare too long at any one thing... be it the stage props... or my eyes.

@@ -2007,13 +2007,13 @@ Assigned Sinner: Helix, Thani
 Eastside Hospital's children's ward is holding a visiting event. The Bureau has decided to dispatch two Sinners to visit the young patients and bring them some cheer.
 
 
-## 1080001-###
+## 1080001-Exhibit Restoration
 
 Duration: 20h
 
 Assigned Sinner: Daffodil
 
-###
+A batch of pottery exhibits at the Eastside Art Museum was damaged in transit, with some pieces showing mild Mania reactions. The Bureau has decided to send Daffodil to assist in the restoration.
 
 
 ## 1081001-###
