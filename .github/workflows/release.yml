@@ -3,6 +3,8 @@ name: Language Downloads
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - ".github/**"
 
 permissions:
   contents: write
@@ -16,16 +18,56 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
       - name: Package language resources
         run: python3 .github/scripts/package_release.py . "$RUNNER_TEMP/downloads"
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
           set -euo pipefail
           short_sha="${GITHUB_SHA:0:12}"
           title="$(python3 -c 'import json; v=json.load(open("version.json"))["resources"]; print("CN " + v["cn"]["resourceVersion"] + " / Global " + v["global"]["resourceVersion"])')"
-          git log -1 --format=%B > "$RUNNER_TEMP/release-notes.md"
+          python3 - "$BEFORE_SHA" "$GITHUB_SHA" "$RUNNER_TEMP/release-notes.md" <<'PY'
+          import subprocess, sys
+
+          before, after, out_path = sys.argv[1], sys.argv[2], sys.argv[3]
+          commits = []
+          if before and set(before) != {"0"}:
+              check = subprocess.run(["git", "merge-base", "--is-ancestor", before, after])
+              if check.returncode == 0:
+                  commits = subprocess.check_output(
+                      ["git", "rev-list", "--reverse", f"{before}..{after}"], text=True
+                  ).splitlines()
+          if len(commits) <= 1:
+              notes = subprocess.check_output(["git", "log", "-1", "--format=%B", after], text=True)
+          else:
+              subjects, files, seen, other_lines = [], [], set(), []
+              for sha in commits:
+                  raw = subprocess.check_output(["git", "log", "-1", "--format=%B", sha], text=True)
+                  lines = [line.rstrip() for line in raw.splitlines()]
+                  if lines and lines[0]:
+                      subjects.append(lines[0])
+                  for line in lines[1:]:
+                      if not line:
+                          continue
+                      if line.startswith("- "):
+                          if line not in seen:
+                              seen.add(line)
+                              files.append(line)
+                      else:
+                          other_lines.append(line)
+              parts = ["\n".join(subjects)]
+              if other_lines:
+                  parts.append("\n".join(other_lines))
+              if files:
+                  parts.append("\n".join(sorted(files)))
+              notes = "\n\n".join(part for part in parts if part) + "\n"
+          with open(out_path, "w", encoding="utf-8", newline="\n") as handle:
+              handle.write(notes)
+          PY
           gh release create "resources-$short_sha" "$RUNNER_TEMP/downloads/"*.zip \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "$title ($short_sha)" --notes-file "$RUNNER_TEMP/release-notes.md" --latest
