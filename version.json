@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "resources": {
     "cn": {
-      "resourceVersion": "2.5.30",
+      "resourceVersion": "2.5.35",
       "languages": [
         "zh-hans"
       ],
       "majorVersion": "2.5",
-      "startupResourceVersion": "2.5.30",
-      "cdnLatestResourceVersion": "2.5.30",
+      "startupResourceVersion": "2.5.35",
+      "cdnLatestResourceVersion": "2.5.35",
       "apkVersion": "2.5.2",
       "sceneVersion": null,
-      "buildRevision": "1131035",
-      "buildRevisionResourceVersion": "2.5.30",
+      "buildRevision": "1134675",
+      "buildRevisionResourceVersion": "2.5.35",
       "apkBaseline": {
         "resourceVersion": "2.5.2",
         "buildRevision": "1117031"
