@@ -2016,13 +2016,13 @@ Assigned Sinner: Daffodil
 A batch of pottery exhibits at the Eastside Art Museum was damaged in transit, with some pieces showing mild Mania reactions. The Bureau has decided to send Daffodil to assist in the restoration.
 
 
-## 1081001-###
+## 1081001-Bloody Headline
 
 Duration: 20h
 
 Assigned Sinner: Arancia
 
-###
+An anonymous informant has sent the Bureau multiple documents that allegedly contain the truth behind an old case. To verify the authenticity and the source of these documents, the Bureau is sending Arancia to conduct an investigation.
 
 
 ## 1099001-Dream Interpretation

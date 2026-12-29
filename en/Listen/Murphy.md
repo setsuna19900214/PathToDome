@@ -102,36 +102,36 @@ Murphy: Are-are you sure you wanna pick me? Okay then... here I go? I-I'm really
 
 Murphy: I feel like... I've gotten a little braver!
 
-### Outfit 1: ###
+### Outfit 1: The Runaway Adventurer
 
 #### Attire Obtained
 
-Murphy: ###
+Murphy: Aaaah! My Otherworld Adventurers' Association certification badge...It's cracked... Hold on, what else is in here... "Mimic Bait Permit"?! Whaaat??
 
 #### Level Up
 
-Murphy: ###
+Murphy: More flexible than ever! I can keep this up for... uh... half a block?
 
 #### Greeting
 
-Murphy: ###
+Murphy: Chief! You came to this world too?! Thank goodness—okay, cover me, quick! I've had those chests with teeth chasing me for eight whole blocks!
 
 #### Ordinary Contact 1
 
-Murphy: ###
+Murphy: Ugh... did I like, wipe out a whole Mimic nest in a past life or something? Is that why they chase me like I owe them money right now?! And why do they all know my face?!
 
 #### Ordinary Contact 2
 
-Murphy: ###
+Murphy: You know, Chief, I can tell chests from Mimics even with my eyes closed... Because real ones don't breathe! But hey, now that you're here, at least we've got each other when we're running for our lives, hehe...
 
 #### Idle
 
-Murphy: ###
+Murphy: Hmm... maybe I try opening it upside down this time? Or with my eyes shut? Or... ooh, what if I hold a cat and use its paws?
 
 #### Annoyed
 
-Murphy: ###
+Murphy: Oh, the bite marks on my head? Yeah, no, that's nothing. Just got chomped earlier. Doesn't hurt! Really, it doesn't... It's just a little embarrassing...
 
 #### Special Attention
 
-Murphy: ###
+Murphy: Why are you looking at me like that?! My...my hands are shaking! ... Oh no. Oh no. I shook it so much the lid just—it popped open—aaah—RUN, Chief!

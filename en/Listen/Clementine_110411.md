@@ -102,36 +102,36 @@ Clementine: The story begins, a crime unfolds—and you... you just happened to 
 
 Clementine: Look closely. The truth is often hidden between the lines.
 
-### Outfit 1: ###
+### Outfit 1: Crimson Huntress
 
 #### Attire Obtained
 
-Clementine: ###
+Clementine: The ink has dried, and the contract is now in effect. Relax, my dear client. I'll be your most loyal predator... until this banquet ends.
 
 #### Level Up
 
-Clementine: ###
+Clementine: The prey's scent grows richer... Seems like tonight's reward will be more generous than expected.
 
 #### Greeting
 
-Clementine: ###
+Clementine: Good evening, my dear client. Is the target list ready? Or... would you like me to taste the "deposit" first?
 
 #### Ordinary Contact 1
 
-Clementine: ###
+Clementine: My work is a lot like writing. I observe, plan the layout, then pull the "trigger" at just the right moment and pay off the foreshadowing... The only difference is that a gun always leaves a prettier scar than ink ever could.
 
 #### Ordinary Contact 2
 
-Clementine: ###
+Clementine: I have no interest in gold or jewels. As long as the prey you choose is fresh enough, I'd call that a fair deal. Of course, if you really can't afford my fee... I wouldn't mind accepting something else in exchange.
 
 #### Idle
 
-Clementine: ###
+Clementine: The moon has already risen, yet you still haven't given the order... Are you testing my patience, or hoping I'll make the first move?
 
 #### Annoyed
 
-Clementine: ###
+Clementine: I'd suggest behaving yourself... If this keeps up, I can't promise I won't do something the contract doesn't cover.
 
 #### Special Attention
 
-Clementine: ###
+Clementine: Oh dear, you're standing too close to the muzzle. I can barely hear the prey's heartbeat now... Is this some form of pre-mission entertainment you've prepared for me, perhaps?

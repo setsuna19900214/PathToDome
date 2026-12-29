@@ -2588,9 +2588,9 @@ A window, sealed shut for many years, is quietly opened to welcome the first gen
 
 Somewhere far away, a woman gazes toward Morveth Castle with keen interest. She raises her hand, observing as a wound slowly forms on her ring finger, circling all the way around. Blood seeps out and trickles down along her veins.
 
-Mysterious Woman: ...I would've been fine with it not returned, but why did you have to destroy it? It's not like I lost the ring on purpose.
+Mysterious Figure: ...I would've been fine with it not returned, but why did you have to destroy it? It's not like I lost the ring on purpose.
 
-Mysterious Woman: I'll find you later for compensation.
+Mysterious Figure: I'll find you later for compensation.
 
 With a slight pressure from her fingertips, her blood congeals and changes color, transforming into a new ring. The woman chuckles softly before turning and vanishing into the shadows.
 

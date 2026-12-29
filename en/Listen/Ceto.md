@@ -136,36 +136,36 @@ Ceto: Move your hand any closer and I'll assume you want to test how sharp this 
 
 Ceto: I can see it in your eyes... the same madness as mine. Good, this ghost ship needs someone like you who "fits in" with the crew. Come, we can sail anywhere together, even to hell's harbor.
 
-### Outfit 2: ###
+### Outfit 2: Vigil by Night
 
 #### Attire Obtained
 
-Ceto: ###
+Ceto: Tsk, would've been nice to know about this field op sooner... Rancor's uniform stands out too much. I had to borrow from your closet. Went through half of it just to find something tolerable.
 
 #### Level Up
 
-Ceto: ###
+Ceto: Target's in sight. You keep watch. Don't let it get away.
 
 #### Greeting
 
-Ceto: ###
+Ceto: Target changed course. We move now. Engine's hot, get in.
 
 #### Ordinary Contact 1
 
-Ceto: ###
+Ceto: Area's clear. We won't have company for a while. Just you and me now... Don't- don't read into it. It's just a status report.
 
 #### Ordinary Contact 2
 
-Ceto: ###
+Ceto: Think that's barbecue on the wind. You smell it?....Oh, you don't? Never mind, then. Somebody's stomach was growling. Figured I'd break my rule and swing by somewhere after this...
 
 #### Idle
 
-Ceto: ###
+Ceto: Tired already? Fine, take a break. One less thing to worry about on my end. Just... find a safe spot. Don't wander off.
 
 #### Annoyed
 
-Ceto: ###
+Ceto: ...Wrong size, that's all. Except every time I lift my arm, the cuff rubs and I remember exactly whose clothes these are... and it throws me off.
 
 #### Special Attention
 
-Ceto: ###
+Ceto: You just had me watching the alley. What, changed your mind? Alright, I'll walk the rest of the street with you. You watch ahead. I'll keep an eye on our surroundings.
